@@ -71,14 +71,15 @@ Through this project, I explored:
 - Main lobes, side lobes and frequency resolution.
 - Practical signal analysis using Python.
 
-##References
+
+References
 
 1. A. V. Oppenheim and R. W. Schafer, Discrete-Time Signal Processing, 3rd Edition.
 2. J. G. Proakis and D. G. Manolakis, Digital Signal Processing: Principles, Algorithms, and Applications, 4th Edition.
 3. National Instruments, Understanding FFTs and Windowing.
 4. Keysight Technologies, Why Measuring in the Time Domain and Frequency Domain Is the Same, But Not.
 
-##Author
+Author
 
 Mahapurni S
 

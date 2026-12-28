@@ -42,22 +42,20 @@ The application explores the behaviour of commonly used window functions:
 **Installation and Execution**
 
 1. Clone or download this repository.
-2. Install the required dependencies:
-
-pip install numpy matplotlib scipy streamlit
-
-3. Run the application:
-
-streamlit run app.py
-
+2. Install the required dependencies:  pip install numpy matplotlib scipy streamlit
+3. Run the application:  streamlit run app.py
 4. Open the local URL provided by Streamlit in your browser.
 
 **Project Structure**
 
-window-leakage-analyzer/
+window-leakage-analyzer
+
 │
+
 ├── app.py
+
 ├── README.md
+
 └── requirements.txt
 
 **Learning Outcomes**

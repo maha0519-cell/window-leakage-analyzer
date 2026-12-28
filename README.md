@@ -1,4 +1,4 @@
-**Window Leakage Analyzer**
+**Window Spectral Leakage Analyzer**
 
 An interactive Python application built using Streamlit to explore window functions and spectral leakage in Discrete Fourier Transform (DFT) analysis.
 

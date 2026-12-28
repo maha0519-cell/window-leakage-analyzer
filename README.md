@@ -1,18 +1,17 @@
-Window Leakage Analyzer
+**Window Leakage Analyzer**
 
 An interactive Python application built using Streamlit to explore window functions and spectral leakage in Discrete Fourier Transform (DFT) analysis.
 
 The application demonstrates how different window functions affect frequency-domain representation, using both synthetic signals and real-world audio recordings.
 
-Project Objectives
+**Project Objectives**
 
 - Understand the behaviour of different window functions.
-- Visualise spectral leakage in frequency-domain analysis.
 - Compare the frequency responses of different windows.
 - Investigate how segment length affects frequency resolution.
-- Analyse real-world audio signals alongside controlled synthetic signals.
+- Analyse real-world audio signals alongside controlled synthetic (self-generated) signals.
 
-Features
+**Features**
 
 - Upload audio files in WAV format.
 - Supports mono and stereo audio.
@@ -23,7 +22,7 @@ Features
 - Examine the effects of windowing on spectral leakage.
 - View audio information such as sampling frequency, number of samples and duration.
 
-Window Functions
+**Window Functions**
 
 The application explores the behaviour of commonly used window functions:
 
@@ -32,7 +31,7 @@ The application explores the behaviour of commonly used window functions:
 - Hamming
 - Blackman
 
-Technologies Used
+**Technologies Used**
 
 - Python
 - NumPy
@@ -40,7 +39,7 @@ Technologies Used
 - SciPy
 - Streamlit
 
-Installation and Execution
+**Installation and Execution**
 
 1. Clone or download this repository.
 2. Install the required dependencies:
@@ -53,7 +52,7 @@ streamlit run app.py
 
 4. Open the local URL provided by Streamlit in your browser.
 
-Project Structure
+**Project Structure**
 
 window-leakage-analyzer/
 │
@@ -61,7 +60,7 @@ window-leakage-analyzer/
 ├── README.md
 └── requirements.txt
 
-Learning Outcomes
+**Learning Outcomes**
 
 Through this project, I explored:
 
@@ -72,14 +71,14 @@ Through this project, I explored:
 - Practical signal analysis using Python.
 
 
-References
+**References**
 
 1. A. V. Oppenheim and R. W. Schafer, Discrete-Time Signal Processing, 3rd Edition.
 2. J. G. Proakis and D. G. Manolakis, Digital Signal Processing: Principles, Algorithms, and Applications, 4th Edition.
 3. National Instruments, Understanding FFTs and Windowing.
 4. Keysight Technologies, Why Measuring in the Time Domain and Frequency Domain Is the Same, But Not.
 
-Author
+**Author**
 
 Mahapurni S
 

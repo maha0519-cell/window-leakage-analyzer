@@ -1,4 +1,4 @@
-##**Window Leakage Analyzer**
+# Window Leakage Analyzer
 
 🔗 **Live app:** [window-leakage-analyzer.streamlit.app] (https://window-leakage-analyzer-xxexitstjbtcq9htp2wjgs.streamlit.app/)
 

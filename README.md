@@ -1,4 +1,4 @@
-#**Window Leakage Analyzer**
+##**Window Leakage Analyzer**
 
 🔗 **Live app:** [window-leakage-analyzer.streamlit.app] (https://window-leakage-analyzer-xxexitstjbtcq9htp2wjgs.streamlit.app/)
 
@@ -67,12 +67,12 @@ Through this project, I explored:
 - Main lobes, side lobes and frequency resolution.
 - Practical signal analysis using Python.
 
-## Screenshots
+### Screenshots
 
-### Selected audio segment
+#### Selected audio segment
 ![Selected audio segment](assets/app-time-domain.png)
 
-### Window and spectrum comparison
+#### Window and spectrum comparison
 ![Window and spectrum comparison](assets/app-spectrum-comparison.png)
 
 **References**

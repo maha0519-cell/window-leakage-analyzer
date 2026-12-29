@@ -49,12 +49,10 @@ The application explores the behaviour of commonly used window functions:
 **Project Structure**
 
 window-leakage-analyzer
-  │
-  ├── app.py
-  │
-  ├── README.md
-  │
-  └── requirements.txt
+    │
+    ├── app.py 
+    ├── README.md
+    └── requirements.txt
 
 **Learning Outcomes**
 

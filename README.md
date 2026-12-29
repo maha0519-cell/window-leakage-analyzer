@@ -54,6 +54,7 @@ window-leakage-analyzer
     ├── README.md
     └── requirements.txt
 
+
 **Learning Outcomes**
 
 Through this project, I explored:
@@ -64,6 +65,13 @@ Through this project, I explored:
 - Main lobes, side lobes and frequency resolution.
 - Practical signal analysis using Python.
 
+## Screenshots
+
+### Selected audio segment
+![Selected audio segment](assets/app-time-domain.png)
+
+### Window and spectrum comparison
+![Window and spectrum comparison](assets/app-spectrum-comparison.png)
 
 **References**
 
